@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:background="#FAFAFA">
+
+    <TextView
+        android:id="@+id/appTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Фоторедактор"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="48dp"/>
+
+    <TextView
+        android:id="@+id/appDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Приложение для редактирования фотографий"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_below="@id/appTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"/>
+
+    <LinearLayout
+        android:id="@+id/mainButtonsLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_below="@id/appDescription"
+        android:layout_centerHorizontal="true"
+        android:padding="24dp"
+        android:layout_marginTop="48dp"
+        android:background="@drawable/bg_rounded">
+
+        <Button
+            android:id="@+id/btnGallery"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="📂 Открыть галерею"
+            android:textSize="18sp"
+            android:backgroundTint="#6200EE"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnCamera"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:text="📷 Сделать фото"
+            android:textSize="18sp"
+            android:backgroundTint="#03DAC5"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
